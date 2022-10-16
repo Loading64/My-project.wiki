@@ -1,1 +1,1 @@
-This Titlescreen
+This wiki page is about the title screen in my game.
